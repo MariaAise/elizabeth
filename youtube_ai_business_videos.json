@@ -1,0 +1,97 @@
+{
+  "scraped_at": "2026-03-05T00:00:00",
+  "topic": "YouTube videos about building businesses with AI and small/no teams",
+  "note": "Transcripts not yet fetched. Run: python scrape_youtube_ai_business.py to fetch full English transcripts locally.",
+  "total_found": 14,
+  "with_transcripts": 0,
+  "without_transcripts": 14,
+  "videos": [],
+  "no_transcript_videos": [
+    {
+      "video_id": "BjxS-AQaDkE",
+      "title": "3 $1M+ AI startup ideas to build in 2025 (and how to grow them)",
+      "channel": "Greg Isenberg",
+      "url": "https://www.youtube.com/watch?v=BjxS-AQaDkE",
+      "summary": "AI agents are replacing what teams of people used to do. The real opportunity is not creating better AI but building businesses around AI agents. Discusses solopreneurship and wearing all different hats."
+    },
+    {
+      "video_id": "5MseF3lv69k",
+      "title": "7 $1M+ AI startup ideas you can launch tomorrow with $0",
+      "channel": "Greg Isenberg",
+      "url": "https://www.youtube.com/watch?v=5MseF3lv69k",
+      "summary": "Good opportunity for people who don't want to work in really big teams. A different play for solopreneurship. AI voice/chat interfaces replacing labor, receptionists among first areas disrupted."
+    },
+    {
+      "video_id": "QMInAfhIuTQ",
+      "title": "I run a $180M+ company...here's how I'm using AI on a daily basis",
+      "url": "https://www.youtube.com/watch?v=QMInAfhIuTQ",
+      "summary": "CEO describes AI as 'a new continent with 10 billion geniuses willing to work for free.' Not firing people, but not hiring people they otherwise would. K-shaped future with AI adoption."
+    },
+    {
+      "video_id": "G4nsGvL4Fo0",
+      "title": "I Make $15K/Month With 2 AI Apps",
+      "url": "https://www.youtube.com/watch?v=G4nsGvL4Fo0",
+      "summary": "Fernando: 'I don't have any employees or co-founders; it's only me.' Making $15K/month working 4 hours/day. Costs ~$1K/month, 90%+ profit margins."
+    },
+    {
+      "video_id": "Hm0DZtiKUI8",
+      "title": "How To Build a Startup Team of AI Agents (n8n, OpenAI, FeedHive)",
+      "url": "https://www.youtube.com/watch?v=Hm0DZtiKUI8",
+      "summary": "Startup went from 9 people to 4 by replacing half the team with AI agents. 'Very likely that startup founders can go back to basics and become a solopreneur.'"
+    },
+    {
+      "video_id": "WctFUP4w0sc",
+      "title": "I Built A $1M SaaS In 87 Days",
+      "url": "https://www.youtube.com/watch?v=WctFUP4w0sc",
+      "summary": "Built a million-dollar SaaS in 87 days targeting solopreneurs and small business owners."
+    },
+    {
+      "video_id": "w0H1-b044KY",
+      "title": "How to Build & Sell AI Agents: Ultimate Beginner's Guide",
+      "url": "https://www.youtube.com/watch?v=w0H1-b044KY",
+      "summary": "AI agent = 'a digital worker that understands instructions and takes actions.' Like having a digital employee."
+    },
+    {
+      "video_id": "XVO3zsHdvio",
+      "title": "Build Everything with AI Agents: Here's How",
+      "url": "https://www.youtube.com/watch?v=XVO3zsHdvio",
+      "summary": "2025 = the year of AI agents. Beginner-friendly guide to building AI agents for business."
+    },
+    {
+      "video_id": "-D3gAufSf1s",
+      "title": "How to Print Money with AI (3 Stupidly Simple Side Hustles)",
+      "url": "https://www.youtube.com/watch?v=-D3gAufSf1s",
+      "summary": "No code, no audience, no money needed. AI makes earning easier than ever but window won't last forever."
+    },
+    {
+      "video_id": "irEi7DVBHdA",
+      "title": "Meet The Kid Who Made $1M with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=irEi7DVBHdA",
+      "summary": "20yo college student made $1M+ in one year selling AI-generated books, few hours a day while in school."
+    },
+    {
+      "video_id": "ibzSgp8B2Hw",
+      "title": "How I find $130K/month AI SaaS Opportunities hiding in plain sight",
+      "url": "https://www.youtube.com/watch?v=ibzSgp8B2Hw",
+      "summary": "Every manual task is an LLM opportunity. Stripe exports -> AI revenue analysis ($50-100K MRR), CRM -> AI presentations ($80-120K MRR)."
+    },
+    {
+      "video_id": "dCfjog4Np4A",
+      "title": "How I Made a Faceless YouTube Channel Using AI ($10K/month)",
+      "url": "https://www.youtube.com/watch?v=dCfjog4Np4A",
+      "summary": "One-person AI-powered faceless YouTube channel generating $10K/month."
+    },
+    {
+      "video_id": "omw1MEvMCo0",
+      "title": "I Built a Personal Assistant AI Agent with No Code in n8n",
+      "url": "https://www.youtube.com/watch?v=omw1MEvMCo0",
+      "summary": "AI agent as 24/7 personal assistant costing a fraction of hiring a human."
+    },
+    {
+      "video_id": "2GZ2SNXWK-c",
+      "title": "N8N FULL COURSE 6 HOURS (Build & Sell AI Automations + Agents)",
+      "url": "https://www.youtube.com/watch?v=2GZ2SNXWK-c",
+      "summary": "Full course on building and selling AI automations. Real business flow examples."
+    }
+  ]
+}
