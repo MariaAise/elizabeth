@@ -118,14 +118,41 @@ CURATED_VIDEOS = [
 
 # ── YouTube search queries for discovering more videos ────────────────────
 SEARCH_QUERIES = [
-    "I built my business with AI and 2 people",
-    "built my company with AI no employees",
-    "one person AI business solopreneur",
-    "replaced employees with AI agents",
-    "solopreneur AI business million dollar",
-    "AI replaced my team startup",
-    "built business with AI small team",
-    "run my company with AI no hiring",
+    # Hustle/money clickbait (the biggest category)
+    "how I make money with AI",
+    "make money with ChatGPT",
+    "AI side hustle 2024",
+    "AI side hustle 2025",
+    "make $10k with AI",
+    "passive income AI",
+    "quit my job AI business",
+    "AI millionaire",
+    # Agency/freelance grift
+    "AI automation agency",
+    "AI agency SMMA",
+    "sell AI services to businesses",
+    "AI freelancing make money",
+    "start AI agency no experience",
+    # No-code SaaS bros
+    "build AI SaaS no coding",
+    "AI business no code",
+    "launch AI app no coding",
+    # Replace workers / solopreneur
+    "fire your employees AI",
+    "replace workers with AI",
+    "solopreneur AI tools",
+    "one person business AI",
+    "run business alone with AI",
+    # Content/dropshipping grift
+    "AI dropshipping business",
+    "AI content creation business",
+    "faceless YouTube channel AI",
+    "make money AI generated content",
+    # Generic get-rich clickbait
+    "best AI business ideas 2025",
+    "AI business ideas for beginners",
+    "ChatGPT business ideas",
+    "how to get rich with AI",
 ]
 
 OUTPUT_FILE = "youtube_ai_business_videos.json"
